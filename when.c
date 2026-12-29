@@ -351,7 +351,7 @@ usage(int argc, char **argv)
 int
 main(int argc, char **argv)
 {
-  char ch;
+  int ch;
 
   if (argc > 1) {
     while ((ch = getopt(argc, argv, "hn:tvVz")) != -1) {
