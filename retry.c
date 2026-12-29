@@ -147,7 +147,7 @@ usage(char *prog)
 int
 main(int argc, char **argv)
 {
-  char ch;
+  int ch;
   int i, ci, l;
   char command[1024];
   char *current;
